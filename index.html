@@ -313,6 +313,7 @@ input[type=range]{width:100%;margin:16px 0 8px;accent-color:var(--ink);height:28
 .stop.part .tile .state{background:#FFF3C2;color:var(--ink)}
 /* ch2 three problems */
 .pain.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pain .p em{display:block;font-style:normal;font-weight:700;color:var(--y);margin-top:14px;padding-top:12px;border-top:2px solid #3A3D40;font-size:16px;line-height:1.5}
 .pain .p b{font-size:26px}
 /* ch2 slider */
 .calc-top{display:flex;justify-content:space-between;align-items:baseline}
@@ -535,9 +536,9 @@ input[type=range]{width:100%;margin:16px 0 8px;accent-color:var(--ink);height:28
     <div class="block lb">
       <h2>觀察到的三個問題</h2>
       <div class="pain three ch-art">
-        <div class="p"><b>封口要能防拆</b><p>買賣雙方都要確定包裹沒被打開過，所以封口還是需要防盜貼紙。</p></div>
-        <div class="p"><b>空袋很佔位置</b><p>拆完包裹，手上多一個攤開的袋子，不好帶也不好收。</p></div>
-        <div class="p"><b>不會特地去還</b><p>如果要為了還袋子專程出門，多數人就不會還。</p></div>
+        <div class="p"><b>怕包裹被偷拆</b><p>買賣雙方都要確定袋子封口的完整性。</p><em>防盜貼紙封口，清潔時除去殘膠</em></div>
+        <div class="p"><b>黏了就只能丟</b><p>破壞袋靠膠條封口，撕開就無法再用。</p><em>採用可以重複利用的 rPET 循環袋</em></div>
+        <div class="p"><b>不想特地去還</b><p>為了還袋，專程出門太過麻煩。</p><em>回收站設在日常的必經之地，順手就能還</em></div>
       </div>
     </div>
     <div class="block lb two">
@@ -1288,7 +1289,7 @@ var loopLit=+(store.get(KEYL)||0), drawLoop;
 
 // ---- ch8 composition + bars ----
 (function(){
-  const M=[['rPET 布料',91,'#F4B41A'],['PET 拉鍊與扣環帶',4,'#A87503'],['PET 膜與標籤',2,'#DB9C0E'],['PET 縫線',1,'#F9DA7A'],['金屬拉頭',2,'#C9C4BA']];
+  const M=[['rPET 布料',91,'#F4B41A'],['PET 拉鍊與扣環帶',4,'#F8CB55'],['PET 膜與標籤',2,'#FBDF92'],['PET 縫線',1,'#FDF0C8'],['金屬拉頭',2,'#C9C4BA']];
   $('#comp').innerHTML=M.map(m=>'<i style="flex:'+m[1]+';background:'+m[2]+'" title="'+m[0]+' '+m[1]+'%"></i>').join('');
   $('#compLegend').innerHTML=M.map(m=>'<span><i style="background:'+m[2]+'"></i>'+m[0]+'<b>約 '+m[1]+'%</b></span>').join('');
   const B=[[80,43.5],[90,29.1],[95,23.0],[97,20.9]];
