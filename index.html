@@ -354,6 +354,7 @@ input[type=range]{width:100%;margin:16px 0 8px;accent-color:var(--ink);height:28
 .ratios .ratio{display:flex;height:34px;border-radius:10px;overflow:hidden;margin:6px 0;box-shadow:0 0 0 1.5px var(--line)}
 .ratios .ratio i{display:flex;align-items:center;padding-left:10px;font-style:normal;font-size:13px;font-weight:700;color:var(--ink);white-space:nowrap;overflow:hidden}
 .ratios .ratio i em{font-style:normal}
+.ratios .ratio i.sm{padding-left:0;justify-content:center;font-size:12px}
 .ratios .ratio i + i{border-left:1.5px solid var(--line)}
 /* ch7 stack */
 .stack{height:78px;border-radius:16px;overflow:visible;gap:3px;margin-top:14px}
@@ -811,8 +812,8 @@ input[type=range]{width:100%;margin:16px 0 8px;accent-color:var(--ink);height:28
       <h2>標準色</h2>
       <div class="swatches ch-art" id="swatches"></div>
       <div class="ratios ch-art">
-        <div><span class="small"><b>袋身</b></span><div class="ratio"><i style="flex:92;background:#F4B41A"><em>袋身黃 92%</em></i><i style="flex:8;background:#1F2123"></i></div><span class="small muted">墨黑 8%：標語、寄件單框線、拉鍊</span></div>
-        <div><span class="small"><b>回收站</b></span><div class="ratio"><i style="flex:73;background:#FBFAF7"><em>暖白 73%</em></i><i style="flex:20;background:#1F2123;color:#FBFAF7"><em>墨黑 20%</em></i><i style="flex:7;background:#F5C21B"></i></div><span class="small muted">Furl 黃 7%：頂部標示、掃描框、投入口</span></div>
+        <div><span class="small"><b>袋身</b></span><div class="ratio"><i style="flex:92;background:#F4B41A"><em>袋身黃 92%</em></i><i class="sm" style="flex:8;background:#1F2123;color:#FBFAF7"><em>8%</em></i></div><span class="small muted">墨黑 8%：標語、寄件單框線、拉鍊</span></div>
+        <div><span class="small"><b>回收站</b></span><div class="ratio"><i style="flex:73;background:#FBFAF7"><em>暖白 73%</em></i><i style="flex:20;background:#1F2123;color:#FBFAF7"><em>墨黑 20%</em></i><i class="sm" style="flex:7;background:#F5C21B"><em>7%</em></i></div><span class="small muted">Furl 黃 7%：頂部標示、掃描框、投入口</span></div>
       </div>
       <p class="small muted" style="margin-top:8px">比例依袋身與回收站正面插圖的面積估算。點色票可以複製色碼。</p>
     </div>
@@ -1287,7 +1288,7 @@ var loopLit=+(store.get(KEYL)||0), drawLoop;
 
 // ---- ch8 composition + bars ----
 (function(){
-  const M=[['rPET 布料',91,'#F4B41A'],['PET 拉鍊與扣環帶',4,'#1F2123'],['PET 膜與標籤',2,'#55585C'],['PET 縫線',1,'#8A877F'],['金屬拉頭',2,'#C9C4BA']];
+  const M=[['rPET 布料',91,'#F4B41A'],['PET 拉鍊與扣環帶',4,'#A87503'],['PET 膜與標籤',2,'#DB9C0E'],['PET 縫線',1,'#F9DA7A'],['金屬拉頭',2,'#C9C4BA']];
   $('#comp').innerHTML=M.map(m=>'<i style="flex:'+m[1]+';background:'+m[2]+'" title="'+m[0]+' '+m[1]+'%"></i>').join('');
   $('#compLegend').innerHTML=M.map(m=>'<span><i style="background:'+m[2]+'"></i>'+m[0]+'<b>約 '+m[1]+'%</b></span>').join('');
   const B=[[80,43.5],[90,29.1],[95,23.0],[97,20.9]];
