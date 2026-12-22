@@ -1198,7 +1198,7 @@ $('#reset').addEventListener('click',()=>{lit.clear();celebrated=false;store.del
     const ok=n>=19.95; u.classList.toggle('ok',ok); v.classList.toggle('ok',ok);
     pres.forEach(b=>b.setAttribute('aria-pressed',b.dataset.rr===r.value));
     const nn=n<10?n.toFixed(1):Math.round(n);
-    v.textContent=ok?'平均每個袋子用 '+nn+' 次，碳排已經和一次性塑膠袋打平。':'平均每個袋子只用 '+nn+' 次，還不到 20 次，碳排比一次性塑膠袋高。';}
+    v.textContent=ok?(n>20.05?'平均每個袋子用 '+nn+' 次，碳排表現已超越一次性塑膠袋。':'平均每個袋子用 '+nn+' 次，碳排已經和一次性塑膠袋打平。'):'平均每個袋子只用 '+nn+' 次，還不到 20 次，碳排比一次性塑膠袋高。';}
   function touched(){calc.classList.add('touched')}
   r.addEventListener('input',()=>{touched();upd()});
   r.addEventListener('pointerdown',touched);
